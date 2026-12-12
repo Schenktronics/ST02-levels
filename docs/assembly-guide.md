@@ -1,6 +1,6 @@
 # ST-02 Levels: Assembly Guide
 
-This kit takes about 20-30 minutes and 22 solder joints. There are no polarized parts, and the pots only fit one way, so it makes a good first Eurorack build.
+This kit has 22 solder joints and takes about 20-30 minutes to build. There are no polarized parts, and the pots only fit one way, so it makes a good first Eurorack build.
 
 <img src="images/outline-bare-parts.svg" alt="The faceplate and the bare PCB, before assembly" width="260">
 
@@ -45,7 +45,7 @@ You only need the basics for this kit:
 
 ## Building with the solder jig (optional)
 
-The jig is a 3D-printable block that holds the two pots and four jacks square and centered while you solder them, in place of the faceplate. Download [ST-02_Solder_Jig.stl](../hardware/jig/ST-02_Solder_Jig.stl) and print it in PLA, pockets facing up, with no supports. It fits the jacks supplied in the kit; panel-mount style jacks won't fit it.
+The jig is a 3D-printable block that holds the two pots and four jacks square and centered while you solder them, in place of the faceplate. Download [ST-02_Solder_Jig.stl](../hardware/jig/ST-02_Solder_Jig.stl) and print it in PLA, pockets facing up, with no supports. It fits the jacks supplied in the kit. Panel-mount style jacks won't fit it.
 
 1. Take the nuts off the jacks.
 2. Insert the pots and jacks into the front of the PCB, as in Step 1. Don't solder anything yet.
@@ -58,7 +58,7 @@ Then fit the faceplate and nuts (Step 2), and snug the nuts down. Don't overtigh
 
 ## Step 1: Fit the pots and jacks
 
-1. Insert the two pots into RV1 and RV2 from the front of the PCB. Each pot only fits one way round: the three pins go in the row of three small holes, and the two mounting lugs go in the large holes. The lugs clip into the board and hold the pot in place.
+1. Insert the two pots into RV1 and RV2 from the front of the PCB. Each pot only fits one way: the three pins go in the row of three small holes, and the two mounting lugs go in the large holes. The lugs clip into the board and hold the pot in place.
 2. Insert the four jacks into J1-J4 from the front of the PCB. Make sure each one sits flat with all three legs through their holes.
 3. Don't solder anything yet.
 
@@ -71,7 +71,7 @@ Then fit the faceplate and nuts (Step 2), and snug the nuts down. Don't overtigh
 3. Rubber bands or small spring clips can be helpful to hold the faceplate and the board together while you work.
 4. Put the jack nuts back on and hand-tighten them for now.
 5. Use a small pair of pliers to rotate the jack bodies as necessary to align them squarely with each other. This step is optional, but a nice touch.
-6. Check that each pot shaft is centered in its hole, and that the PCB is parallel to the faceplate. The shafts are thinner than their holes, and only the solder will hold them, so centering them now stops the knobs rubbing later. The legs have a little play in their holes, which gives you room to adjust.
+6. Check that each pot shaft is centered in its hole, and that the PCB is parallel to the faceplate. The shafts are thinner than their holes, and only the solder will hold them, so centering them now keeps the knobs from rubbing later. The legs have a little play in their holes, which gives you room to adjust.
 
 <img src="images/assembly-2-faceplate.svg" alt="Exploded side view: pots and jacks on the PCB, the faceplate above them, and the jack nuts on top" width="720">
 
@@ -81,7 +81,7 @@ Turn the whole thing over and solder from the back of the PCB.
 
 1. Tack one leg of each part: the square pad of each jack, and the middle pin of each pot. Then check again that the pot shafts are still centered. If one isn't, reheat that joint and adjust.
 2. Solder the remaining pins and pads.
-3. Solder the four large mounting-lug pads of the pots. They connect to the ground plane, so they take a little longer to heat. Hold the iron on until the solder flows into the hole.
+3. Solder the four large mounting-lug pads of the pots. They connect to the ground plane, so they take a little longer to heat. Keep the iron on the pad until the solder flows into the hole.
 4. Snug the nuts down. Don't overtighten: it can strip the jack threads or damage the panel.
 
 > **Using panel-mount style jacks?** The oval pads also take jacks like the CUI MJ-3507. Their tip and switch pins go into the board, but the sleeve is a solder lug on the jack, not a pin. Tack the tip pin instead of the square pad, then solder a short wire from each jack's sleeve lug to its square pad. Without the wire, the jack has no ground.
@@ -112,7 +112,7 @@ Use a multimeter. No power is needed. The easiest way to reach a jack's tip and 
 
 ## Step 6: Install
 
-Mount the module in your case with two M3 screws. How to use it is in the [User Manual](manual.md).
+Mount the module in your case with two M3 screws. The [User Manual](manual.md) explains how to use it.
 
 <img src="images/outline-iso-top-left.svg" alt="Assembled module, isometric view" width="160">
 

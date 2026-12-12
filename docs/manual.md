@@ -27,13 +27,13 @@ There's nothing on the board but jacks and pots, so it doesn't need power.
 
 <img src="images/panel.svg" alt="Panel layout: channel 1 on top (Level 1, In 1, Out 1), a divider line, then channel 2 (Level 2, In 2, Out 2)" width="300">
 
-The panel has two identical channels, separated by the thick line. In each channel the knob is at the top. Below it, the nearer jack is the **input** (unmarked), and the farther jack is the **output**, marked with a **bold ring**.
+The panel has two identical channels, separated by the thick line. In each channel, the knob is at the top. Below it are the **input** jack (unmarked) and then the **output** jack, marked with a **bold ring**.
 
 ## Using the module
 
 ### Level knobs
 
-Turn a knob clockwise for more signal. Fully counterclockwise, the output is at 0 V (off). Fully clockwise, it's close to the full input signal. It's never bigger than the input, because there's no amplifier.
+Turn a knob clockwise for more signal. Fully counterclockwise, the output is at 0 V (off). Fully clockwise, it's close to the full input signal. The output is never larger than the input, because there's no amplifier.
 
 The knob scales the signal toward 0 V. A bipolar LFO swinging ±5 V becomes a smaller swing around 0 V. It isn't shifted or offset.
 
@@ -60,7 +60,7 @@ Each drawing shows the module sending the signal on the left and the modules rec
 
 <img src="images/patch-1-depth.svg" alt="An LFO patched into In 1, with Out 1 going to a filter's cutoff CV input" width="360">
 
-Plenty of filter CV inputs have no attenuator, so a full-size LFO sweeps the filter from closed to wide open. Patch the LFO through channel 1 and use Level 1 to set how far it sweeps.
+Plenty of filter CV inputs have no attenuator, so a full-level LFO sweeps the filter from closed to wide open. Patch the LFO through channel 1 and use Level 1 to set how far it sweeps.
 
 ### One LFO at two depths
 
@@ -78,7 +78,7 @@ With a cable in In 2, the channels are independent. Here channel 1 sets how far 
 
 - **Patch sources into the inputs.** Plug sources into the In jacks (unmarked), not the Out jacks (bold ring). A source patched into an Out jack is wired straight to the knob's wiper, so the knob won't work the way you expect, and turning it fully counterclockwise connects that source directly to ground. Most Eurorack outputs are protected against this, but not all of them are.
 - **Full level is slightly below the input.** A passive attenuator loads both the module feeding it and the module it feeds. With typical Eurorack modules, fully clockwise gives a little less than the original signal, and the middle of the knob gives a bit less than half. That's normal for any passive attenuator. If you need exact levels, use a buffered attenuator.
-- **Pitch CV (V/oct).** Attenuating a pitch CV changes the intervals, so the oscillator won't track in tune. It won't transpose.
+- **Pitch CV (V/oct).** Attenuating a pitch CV changes the intervals, so the oscillator won't track in tune. It doesn't transpose the pitch.
 - **One source into both channels.** When In 2 is empty, In 1 feeds both knobs, so it loads the source a little more. With most modules it makes no difference.
 - **Grounds.** The sleeves of all four jacks are wired together.
 
@@ -86,7 +86,7 @@ With a cable in In 2, the channels are independent. Here channel 1 sets how far 
 
 1. Turn your case off. This module doesn't need power, but you shouldn't be working in a powered case anyway.
 2. Put the module in any free 3HP space. There's no ribbon cable to connect.
-3. Fix it in place with two M3 rack screws. Don't overtighten them.
+3. Secure it with two M3 rack screws. Don't overtighten them.
 
 ## Circuit
 
