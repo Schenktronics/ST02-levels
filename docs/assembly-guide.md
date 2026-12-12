@@ -48,7 +48,7 @@ You only need the basics for this kit:
 The jig is a 3D-printable block that holds the two pots and four jacks square and centered while you solder them, in place of the faceplate. Download [ST-02_Solder_Jig.stl](../hardware/jig/ST-02_Solder_Jig.stl) and print it in PLA, pockets facing up, with no supports. It fits the jacks supplied in the kit; panel-mount style jacks won't fit it.
 
 1. Take the nuts off the jacks.
-2. Push the pots and jacks into the front of the PCB, as in Step 1. Don't solder anything yet.
+2. Insert the pots and jacks into the front of the PCB, as in Step 1. Don't solder anything yet.
 3. Lower the jig over the parts, pockets down, with the end engraved "RV1" over RV1. Wiggle it until every pot and jack seats in its pocket, with the pot shafts in the round holes.
 4. Turn the whole stack over so the jig sits on the bench and the back of the PCB faces up.
 5. Solder all 22 joints, including the pots' four large mounting-lug pads (see Step 3). The board sits 4 mm above the jig, so the plastic stays clear of the iron.
@@ -58,8 +58,8 @@ Then fit the faceplate and nuts (Step 2), and snug the nuts down. Don't overtigh
 
 ## Step 1: Fit the pots and jacks
 
-1. Push the two pots into RV1 and RV2 from the front of the PCB. Each pot only fits one way round: the three pins go in the row of three small holes, and the two mounting lugs go in the large holes. The lugs clip into the board and hold the pot in place.
-2. Push the four jacks into J1-J4 from the front of the PCB. Make sure each one sits flat with all three legs through their holes.
+1. Insert the two pots into RV1 and RV2 from the front of the PCB. Each pot only fits one way round: the three pins go in the row of three small holes, and the two mounting lugs go in the large holes. The lugs clip into the board and hold the pot in place.
+2. Insert the four jacks into J1-J4 from the front of the PCB. Make sure each one sits flat with all three legs through their holes.
 3. Don't solder anything yet.
 
 <img src="images/assembly-1-parts.svg" alt="Front of the PCB with the positions of RV1, RV2, and J1 to J4 highlighted" width="640">
